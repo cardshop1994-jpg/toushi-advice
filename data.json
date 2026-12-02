@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-01 14:16",
+ "updated": "2026-12-02 09:37",
  "plan": [
   {
    "code": "2559",
-   "price": 2852.0,
+   "price": 2887.0,
    "high1y": 3047.0,
-   "drawdown": -6.4,
+   "drawdown": -5.3,
    "yield_pct": null,
    "adjusted": true,
-   "days_since_jump": 118,
+   "days_since_jump": 119,
    "name": "オルカン（全世界株）",
    "target": 0.4
   },
   {
    "code": "1489",
-   "price": 3543.0,
+   "price": 3514.0,
    "high1y": 3599.6,
-   "drawdown": -1.6,
-   "yield_pct": 2.94,
+   "drawdown": -2.4,
+   "yield_pct": 2.96,
    "adjusted": false,
    "days_since_jump": null,
    "name": "日経高配当株50 ETF",
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 168.8,
+   "price": 167.3,
    "high1y": 178.1,
-   "drawdown": -5.2,
-   "yield_pct": 3.17,
+   "drawdown": -6.1,
+   "yield_pct": 3.2,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,7 +36,7 @@
   },
   {
    "code": "8058",
-   "price": 5325.0,
+   "price": 5326.0,
    "high1y": 5806.3,
    "drawdown": -8.3,
    "yield_pct": 2.2,
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 610.5,
-   "high1y": 610.5,
-   "drawdown": 0.0,
-   "yield_pct": 2.57,
+   "price": 589.7,
+   "high1y": 613.4,
+   "drawdown": -3.9,
+   "yield_pct": 2.66,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,9 +58,9 @@
   },
   {
    "code": "1540",
-   "price": 17360.0,
+   "price": 17275.0,
    "high1y": 26500.0,
-   "drawdown": -34.5,
+   "drawdown": -34.8,
    "yield_pct": null,
    "adjusted": false,
    "days_since_jump": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 9661875,
+   "price": 9584440,
    "high1y": 15356278,
-   "drawdown": -37.1,
-   "vs_ma": -7.1,
-   "ret7": -0.7
+   "drawdown": -37.6,
+   "vs_ma": -7.0,
+   "ret7": 0.7
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 271015,
+   "price": 266971,
    "high1y": 531481,
-   "drawdown": -49.0,
-   "vs_ma": -7.5,
-   "ret7": -0.3
+   "drawdown": -49.8,
+   "vs_ma": -7.7,
+   "ret7": -0.1
   }
  ]
 }

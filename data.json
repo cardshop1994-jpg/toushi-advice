@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04 12:41",
+ "updated": "2026-12-04 23:07",
  "plan": [
   {
    "code": "2559",
-   "price": 2887.0,
+   "price": 2860.0,
    "high1y": 3047.0,
-   "drawdown": -5.3,
+   "drawdown": -6.1,
    "yield_pct": null,
    "adjusted": true,
    "days_since_jump": 121,
@@ -14,10 +14,10 @@
   },
   {
    "code": "1489",
-   "price": 3545.0,
+   "price": 3527.0,
    "high1y": 3599.6,
-   "drawdown": -1.5,
-   "yield_pct": 2.93,
+   "drawdown": -2.0,
+   "yield_pct": 2.95,
    "adjusted": false,
    "days_since_jump": null,
    "name": "日経高配当株50 ETF",
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 170.5,
+   "price": 173.5,
    "high1y": 178.1,
-   "drawdown": -4.3,
-   "yield_pct": 3.14,
+   "drawdown": -2.6,
+   "yield_pct": 3.08,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 5380.0,
+   "price": 5335.0,
    "high1y": 5806.3,
-   "drawdown": -7.3,
-   "yield_pct": 2.17,
+   "drawdown": -8.1,
+   "yield_pct": 2.19,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 600.6,
+   "price": 605.1,
    "high1y": 613.4,
-   "drawdown": -2.1,
-   "yield_pct": 2.61,
+   "drawdown": -1.4,
+   "yield_pct": 2.59,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,9 +58,9 @@
   },
   {
    "code": "1540",
-   "price": 17860.0,
+   "price": 17485.0,
    "high1y": 26500.0,
-   "drawdown": -32.6,
+   "drawdown": -34.0,
    "yield_pct": null,
    "adjusted": false,
    "days_since_jump": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 8429548,
+   "price": 8378444,
    "high1y": 15356278,
-   "drawdown": -45.1,
-   "vs_ma": -16.3,
-   "ret7": -12.5
+   "drawdown": -45.4,
+   "vs_ma": -15.6,
+   "ret7": -12.3
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 256942,
+   "price": 254669,
    "high1y": 531481,
-   "drawdown": -51.7,
-   "vs_ma": -9.0,
-   "ret7": -4.4
+   "drawdown": -52.1,
+   "vs_ma": -8.8,
+   "ret7": -3.9
   }
  ]
 }

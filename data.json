@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08 14:51",
+ "updated": "2026-12-09 02:22",
  "plan": [
   {
    "code": "2559",
-   "price": 2820.0,
+   "price": 2828.0,
    "high1y": 3047.0,
-   "drawdown": -7.4,
+   "drawdown": -7.2,
    "yield_pct": null,
    "adjusted": true,
-   "days_since_jump": 123,
+   "days_since_jump": 122,
    "name": "オルカン（全世界株）",
    "target": 0.4
   },
   {
    "code": "1489",
-   "price": 3518.0,
+   "price": 3535.0,
    "high1y": 3599.6,
-   "drawdown": -2.3,
-   "yield_pct": 2.96,
+   "drawdown": -1.8,
+   "yield_pct": 2.94,
    "adjusted": false,
    "days_since_jump": null,
    "name": "日経高配当株50 ETF",
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 173.6,
+   "price": 173.2,
    "high1y": 178.1,
-   "drawdown": -2.5,
-   "yield_pct": 3.08,
+   "drawdown": -2.8,
+   "yield_pct": 3.09,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 5284.0,
+   "price": 5340.0,
    "high1y": 5806.3,
-   "drawdown": -9.0,
-   "yield_pct": 2.21,
+   "drawdown": -8.0,
+   "yield_pct": 2.19,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,7 +47,7 @@
   },
   {
    "code": "8766",
-   "price": 595.6,
+   "price": 595.5,
    "high1y": 613.4,
    "drawdown": -2.9,
    "yield_pct": 2.63,
@@ -58,7 +58,7 @@
   },
   {
    "code": "1540",
-   "price": 18105.0,
+   "price": 18095.0,
    "high1y": 26500.0,
    "drawdown": -31.7,
    "yield_pct": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7655422,
+   "price": 7462102,
    "high1y": 15356278,
-   "drawdown": -50.1,
-   "vs_ma": -18.3,
-   "ret7": -19.4
+   "drawdown": -51.4,
+   "vs_ma": -19.1,
+   "ret7": -22.1
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 233354,
+   "price": 226728,
    "high1y": 531481,
-   "drawdown": -56.1,
-   "vs_ma": -12.3,
-   "ret7": -12.1
+   "drawdown": -57.3,
+   "vs_ma": -13.7,
+   "ret7": -15.1
   }
  ]
 }

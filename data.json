@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08 02:46",
+ "updated": "2026-12-08 14:51",
  "plan": [
   {
    "code": "2559",
-   "price": 2828.0,
+   "price": 2820.0,
    "high1y": 3047.0,
-   "drawdown": -7.2,
+   "drawdown": -7.4,
    "yield_pct": null,
    "adjusted": true,
-   "days_since_jump": 122,
+   "days_since_jump": 123,
    "name": "オルカン（全世界株）",
    "target": 0.4
   },
   {
    "code": "1489",
-   "price": 3535.0,
+   "price": 3518.0,
    "high1y": 3599.6,
-   "drawdown": -1.8,
-   "yield_pct": 2.94,
+   "drawdown": -2.3,
+   "yield_pct": 2.96,
    "adjusted": false,
    "days_since_jump": null,
    "name": "日経高配当株50 ETF",
@@ -25,9 +25,9 @@
   },
   {
    "code": "9432",
-   "price": 173.5,
+   "price": 173.6,
    "high1y": 178.1,
-   "drawdown": -2.6,
+   "drawdown": -2.5,
    "yield_pct": 3.08,
    "adjusted": false,
    "days_since_jump": null,
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 5335.0,
+   "price": 5284.0,
    "high1y": 5806.3,
-   "drawdown": -8.1,
-   "yield_pct": 2.19,
+   "drawdown": -9.0,
+   "yield_pct": 2.21,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 605.1,
+   "price": 595.6,
    "high1y": 613.4,
-   "drawdown": -1.4,
-   "yield_pct": 2.59,
+   "drawdown": -2.9,
+   "yield_pct": 2.63,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,7 +58,7 @@
   },
   {
    "code": "1540",
-   "price": 18095.0,
+   "price": 18105.0,
    "high1y": 26500.0,
    "drawdown": -31.7,
    "yield_pct": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7618137,
+   "price": 7655422,
    "high1y": 15356278,
-   "drawdown": -50.4,
-   "vs_ma": -18.7,
-   "ret7": -19.8
+   "drawdown": -50.1,
+   "vs_ma": -18.3,
+   "ret7": -19.4
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 233609,
+   "price": 233354,
    "high1y": 531481,
-   "drawdown": -56.0,
-   "vs_ma": -12.2,
-   "ret7": -12.0
+   "drawdown": -56.1,
+   "vs_ma": -12.3,
+   "ret7": -12.1
   }
  ]
 }

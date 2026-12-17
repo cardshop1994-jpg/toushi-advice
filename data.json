@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17 12:46",
+ "updated": "2026-12-17 21:00",
  "plan": [
   {
    "code": "2559",
-   "price": 2748.0,
+   "price": 2746.0,
    "high1y": 3028.7,
    "drawdown": -9.3,
    "yield_pct": null,
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 173.5,
+   "price": 173.1,
    "high1y": 178.1,
-   "drawdown": -2.6,
-   "yield_pct": 3.08,
+   "drawdown": -2.8,
+   "yield_pct": 3.09,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,9 +36,9 @@
   },
   {
    "code": "8058",
-   "price": 4920.0,
+   "price": 4910.0,
    "high1y": 5806.3,
-   "drawdown": -15.3,
+   "drawdown": -15.4,
    "yield_pct": 2.38,
    "adjusted": false,
    "days_since_jump": null,
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 546.1,
+   "price": 548.7,
    "high1y": 613.4,
-   "drawdown": -11.0,
-   "yield_pct": 2.87,
+   "drawdown": -10.5,
+   "yield_pct": 2.86,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,7 +58,7 @@
   },
   {
    "code": "1540",
-   "price": 17795.0,
+   "price": 17815.0,
    "high1y": 26500.0,
    "drawdown": -32.8,
    "yield_pct": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7309134,
+   "price": 7405518,
    "high1y": 15356278,
-   "drawdown": -52.4,
-   "vs_ma": -13.5,
-   "ret7": -10.0
+   "drawdown": -51.8,
+   "vs_ma": -11.3,
+   "ret7": -2.2
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 226603,
+   "price": 232158,
    "high1y": 531481,
-   "drawdown": -57.4,
-   "vs_ma": -8.4,
-   "ret7": -6.8
+   "drawdown": -56.3,
+   "vs_ma": -5.5,
+   "ret7": -0.8
   }
  ]
 }

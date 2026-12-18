@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18 12:59",
+ "updated": "2026-12-18 20:43",
  "plan": [
   {
    "code": "2559",
-   "price": 2782.0,
+   "price": 2769.0,
    "high1y": 3028.7,
-   "drawdown": -8.1,
+   "drawdown": -8.6,
    "yield_pct": null,
    "adjusted": true,
    "days_since_jump": 131,
@@ -14,9 +14,9 @@
   },
   {
    "code": "1489",
-   "price": 3410.0,
+   "price": 3415.0,
    "high1y": 3599.6,
-   "drawdown": -5.3,
+   "drawdown": -5.1,
    "yield_pct": 3.05,
    "adjusted": false,
    "days_since_jump": null,
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 175.4,
+   "price": 176.2,
    "high1y": 178.1,
-   "drawdown": -1.5,
-   "yield_pct": 3.05,
+   "drawdown": -1.1,
+   "yield_pct": 3.04,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 4982.0,
+   "price": 4961.0,
    "high1y": 5806.3,
-   "drawdown": -14.2,
-   "yield_pct": 2.35,
+   "drawdown": -14.6,
+   "yield_pct": 2.36,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,9 +47,9 @@
   },
   {
    "code": "8766",
-   "price": 561.4,
+   "price": 560.8,
    "high1y": 613.4,
-   "drawdown": -8.5,
+   "drawdown": -8.6,
    "yield_pct": 2.79,
    "adjusted": false,
    "days_since_jump": null,
@@ -58,9 +58,9 @@
   },
   {
    "code": "1540",
-   "price": 17685.0,
+   "price": 17660.0,
    "high1y": 26500.0,
-   "drawdown": -33.3,
+   "drawdown": -33.4,
    "yield_pct": null,
    "adjusted": false,
    "days_since_jump": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7201564,
+   "price": 7168359,
    "high1y": 15356278,
-   "drawdown": -53.1,
-   "vs_ma": -13.6,
-   "ret7": -4.9
+   "drawdown": -53.3,
+   "vs_ma": -13.0,
+   "ret7": -5.4
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 229903,
+   "price": 232394,
    "high1y": 531481,
-   "drawdown": -56.7,
-   "vs_ma": -6.3,
-   "ret7": -1.7
+   "drawdown": -56.3,
+   "vs_ma": -4.7,
+   "ret7": -0.6
   }
  ]
 }

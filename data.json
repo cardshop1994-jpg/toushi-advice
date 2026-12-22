@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-22 22:06",
+ "updated": "2026-12-23 05:37",
  "plan": [
   {
    "code": "2559",
-   "price": 2838.0,
+   "price": 2769.0,
    "high1y": 3028.7,
-   "drawdown": -6.3,
+   "drawdown": -8.6,
    "yield_pct": null,
    "adjusted": true,
-   "days_since_jump": 132,
+   "days_since_jump": 131,
    "name": "オルカン（全世界株）",
    "target": 0.4
   },
   {
    "code": "1489",
-   "price": 3508.0,
+   "price": 3415.0,
    "high1y": 3599.6,
-   "drawdown": -2.5,
-   "yield_pct": 2.96,
+   "drawdown": -5.1,
+   "yield_pct": 3.05,
    "adjusted": false,
    "days_since_jump": null,
    "name": "日経高配当株50 ETF",
@@ -25,10 +25,10 @@
   },
   {
    "code": "9432",
-   "price": 179.6,
-   "high1y": 179.6,
+   "price": 179.0,
+   "high1y": 179.0,
    "drawdown": 0.0,
-   "yield_pct": 2.98,
+   "yield_pct": 2.99,
    "adjusted": false,
    "days_since_jump": null,
    "name": "NTT",
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 5135.0,
+   "price": 5097.0,
    "high1y": 5806.3,
-   "drawdown": -11.6,
-   "yield_pct": 2.28,
+   "drawdown": -12.2,
+   "yield_pct": 2.3,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 580.0,
+   "price": 571.3,
    "high1y": 613.4,
-   "drawdown": -5.4,
-   "yield_pct": 2.7,
+   "drawdown": -6.9,
+   "yield_pct": 2.74,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,9 +58,9 @@
   },
   {
    "code": "1540",
-   "price": 17375.0,
+   "price": 17660.0,
    "high1y": 26500.0,
-   "drawdown": -34.4,
+   "drawdown": -33.4,
    "yield_pct": null,
    "adjusted": false,
    "days_since_jump": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7301820,
+   "price": 7486287,
    "high1y": 15356278,
-   "drawdown": -52.5,
-   "vs_ma": -7.6,
-   "ret7": 2.0
+   "drawdown": -51.2,
+   "vs_ma": -5.4,
+   "ret7": 4.6
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 236577,
+   "price": 242301,
    "high1y": 531481,
-   "drawdown": -55.5,
-   "vs_ma": -1.8,
-   "ret7": 6.0
+   "drawdown": -54.4,
+   "vs_ma": 0.5,
+   "ret7": 8.6
   }
  ]
 }

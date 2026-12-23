@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23 09:51",
+ "updated": "2026-12-23 18:18",
  "plan": [
   {
    "code": "2559",
-   "price": 2842.0,
+   "price": 2830.0,
    "high1y": 3028.7,
-   "drawdown": -6.2,
+   "drawdown": -6.6,
    "yield_pct": null,
    "adjusted": true,
    "days_since_jump": 132,
@@ -25,9 +25,9 @@
   },
   {
    "code": "9432",
-   "price": 179.2,
+   "price": 179.1,
    "high1y": 179.6,
-   "drawdown": -0.2,
+   "drawdown": -0.3,
    "yield_pct": 2.99,
    "adjusted": false,
    "days_since_jump": null,
@@ -36,10 +36,10 @@
   },
   {
    "code": "8058",
-   "price": 5154.0,
+   "price": 5107.0,
    "high1y": 5806.3,
-   "drawdown": -11.2,
-   "yield_pct": 2.27,
+   "drawdown": -12.0,
+   "yield_pct": 2.29,
    "adjusted": false,
    "days_since_jump": null,
    "name": "三菱商事",
@@ -47,10 +47,10 @@
   },
   {
    "code": "8766",
-   "price": 579.2,
+   "price": 579.4,
    "high1y": 613.4,
-   "drawdown": -5.6,
-   "yield_pct": 2.71,
+   "drawdown": -5.5,
+   "yield_pct": 2.7,
    "adjusted": false,
    "days_since_jump": null,
    "name": "東京海上",
@@ -58,9 +58,9 @@
   },
   {
    "code": "1540",
-   "price": 17365.0,
+   "price": 17305.0,
    "high1y": 26500.0,
-   "drawdown": -34.5,
+   "drawdown": -34.7,
    "yield_pct": null,
    "adjusted": false,
    "days_since_jump": null,
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7669116,
+   "price": 7650552,
    "high1y": 15356278,
-   "drawdown": -50.1,
-   "vs_ma": -3.1,
-   "ret7": 7.2
+   "drawdown": -50.2,
+   "vs_ma": -2.5,
+   "ret7": 7.3
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 246975,
+   "price": 246130,
    "high1y": 531481,
-   "drawdown": -53.5,
-   "vs_ma": 2.4,
-   "ret7": 10.7
+   "drawdown": -53.7,
+   "vs_ma": 2.3,
+   "ret7": 11.7
   }
  ]
 }

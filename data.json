@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 18:12",
+ "updated": "2026-12-27 02:04",
  "plan": [
   {
    "code": "2559",
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7949764,
+   "price": 7989109,
    "high1y": 15356278,
-   "drawdown": -48.2,
-   "vs_ma": 3.8,
-   "ret7": 4.5
+   "drawdown": -48.0,
+   "vs_ma": 4.3,
+   "ret7": 5.0
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 253663,
+   "price": 255288,
    "high1y": 531481,
-   "drawdown": -52.3,
-   "vs_ma": 6.0,
-   "ret7": 0.3
+   "drawdown": -52.0,
+   "vs_ma": 6.6,
+   "ret7": 1.0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:32",
+ "updated": "2026-12-29 06:46",
  "plan": [
   {
    "code": "2559",
@@ -8,7 +8,7 @@
    "drawdown": -4.4,
    "yield_pct": null,
    "adjusted": true,
-   "days_since_jump": 136,
+   "days_since_jump": 137,
    "name": "オルカン（全世界株）",
    "target": 0.4
   },
@@ -72,20 +72,20 @@
   {
    "code": "BTC",
    "name": "ビットコイン",
-   "price": 7854705,
+   "price": 7917410,
    "high1y": 15356278,
-   "drawdown": -48.9,
-   "vs_ma": 3.7,
-   "ret7": 8.0
+   "drawdown": -48.4,
+   "vs_ma": 4.5,
+   "ret7": 8.8
   },
   {
    "code": "ETH",
    "name": "イーサリアム",
-   "price": 249867,
+   "price": 253464,
    "high1y": 531481,
-   "drawdown": -53.0,
-   "vs_ma": 4.7,
-   "ret7": 4.0
+   "drawdown": -52.3,
+   "vs_ma": 6.1,
+   "ret7": 5.5
   }
  ]
 }
